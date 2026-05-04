@@ -1,0 +1,242 @@
+*, body {
+  margin:0;
+  width:100%;
+  scroll-behavior: smooth;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+.flex-line {
+  display: flex;
+  flex-direction: row;
+}
+
+
+.fond-42-p1 {
+  background-image: url("https://42.fr/wp-content/uploads/2025/07/42UP-campus-hero.jpg");
+  height: 100vh;
+  position: absolute;
+}
+
+.background {
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:cover;
+  width:100%;
+}
+
+/*
+  P1 home
+*/
+#container-p1{
+  height:100vh;
+  width:100%;
+}
+
+#middle-box {
+  margin-bottom: 130px;  
+}
+
+.blur-title {
+  backdrop-filter: blur(4px);
+  font-size: 100px;
+  color: black;
+  font-style: italic;
+}
+
+.title {
+  backdrop-filter: blur(4px);
+
+  text-align: center;
+  height: 100vh;
+  color: white; 
+}
+
+.meslink{
+  width:35%;
+  margin-left: 32%;
+  padding:10px;
+}
+
+.meslink>a{
+  color: white;	
+  margin:5px;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow: 0px 0px 40px rgba(0 0 0 / 50%);
+  transition:transform 0.04s ease-in-out;
+}
+
+.meslink>a:hover{
+  transform:scale(1.15);
+}
+
+
+/*
+  navbar   
+*/
+#container-navbar {
+  position:fixed;
+  margin: 20px;
+  width:3%; 
+}
+
+#nav-bar {
+  width: 85px;
+  height: 320px;
+
+  border: 1px solid grey;
+  border-radius: 20px;
+
+  box-shadow: 0 0 40px rgba(0 0 0 / 50%);
+}
+
+.cercle {
+  margin: auto;
+  margin-top: 10px;
+
+background-color: lightgrey;
+width: 65px;
+height: 65px;
+
+border: 1px solid white;
+border-radius: 50%;
+}
+
+a#link-navbar {
+font-size: 45px;
+
+margin-left: 15px;
+margin-bottom: 20px;
+color: white;
+}
+
+
+/*
+  P2-3 resume     
+*/ 
+
+.Titre-n1 {
+box-shadow: 0px 0px 5px rgb(0 0 0 /85%);
+font-size:400%;
+width: 50%;
+margin-left:auto;
+margin-right:auto;
+padding: 10px 0 10px 0;
+}
+
+#container-card{
+width: 25%;
+margin-top: 150px;
+margin-left:auto;
+margin-right:auto;
+}
+
+table{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+tbody{
+  margin-top:5%;
+  border-radius:5%;
+
+  width:100%; 
+}
+td, h2{
+  text-align:center;
+}
+
+h2 {
+  padding-top: 15px;
+  padding-bottom: 40px;
+  font-style: italic;
+}
+
+h1#name {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-size: 45px;
+  text-shadow: 0px 2px 4px grey;
+}
+
+.img1{
+  width:50%;
+
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow: 0px 0px 40px rgba(0 0 0 / 50%);
+  border-radius:5%;
+
+  padding-right:1%;
+  padding-left:1%;
+  padding-top:1%;
+}
+.img2{
+  width:10%;
+}
+
+.contact{
+  background-color:black;
+}
+
+#container-competence{
+width:75%;
+margin-top:5%;
+margin-bottom:5%;
+margin-left:auto;
+margin-right:auto;
+box-shadow: 0px 0px 5px rgb(0 0 0 /85%);
+padding-bottom:3%;
+
+}
+
+.bord_paragraph{
+width:80%;
+margin-top:1%;
+box-shadow: 0px 0px 5px rgb(0 0 0 /85%);
+border-radius:5px;
+padding:2%;
+}
+
+.centre-txt2{
+margin-left:auto;
+margin-right:auto;
+display:flex;
+justify-content:center;
+font-size:150%;
+width:85%;
+text-align: justify;
+}
+
+.all-center{
+margin-left:auto;
+margin-right:auto;
+}
+
+.esp-titre{
+padding-top:1%;
+font-size:200%;
+}
+
+.meslink > a > .contact-box {
+  color: black;
+  font-style: italic;
+}
+.title .contact-box {
+  color: black;
+}
+.title {
+  font-size: 1.5rem;
+}
+
+.title .contact-box {
+  font-size: 0.6rem;
+}

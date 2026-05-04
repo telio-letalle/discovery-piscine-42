@@ -1,0 +1,44 @@
+.menu {
+	text-align: center;
+}
+
+.menu .categorie {
+	display: inline-block;
+	vertical-align: top;
+	background-color: lightblue;
+}
+
+.menu .categorie ul {
+	display: none;
+	position: absolute;
+	margin: 0;
+	padding: 0;
+	list-style: none;	
+}
+
+.menu .categorie:hover ul {
+	display: block;
+}
+
+.menu h3,
+.menu a {
+	display: block;
+	margin: 0;
+	padding: .5em 1.5em;
+	font-size: inherit;
+	color: black;
+	background-color: lightblue;
+	text-decoration: none;
+	box-sizing: border-box;
+	width: 10em;
+}
+
+.menu .categorie:hover h3 {
+	color: white;
+	background-color: steelblue;
+}
+
+.menu a:hover {
+	color: white;
+	background-color: skyblue;
+}

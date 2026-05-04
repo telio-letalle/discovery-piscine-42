@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Titre de la page</title>
+  <style></style>
+
+  <script>
+    function alert30() {
+      alert("Please, use me...");
+    }    
+
+    function mbrGaucheIsValid() {
+      const value = Number(document.getElementById("mbrgauche").value);
+      return Number.isInteger(value) && value >= 0;
+    }
+    function mbrDroitIsValid() {
+      const value = Number(document.getElementById("mbrdroit").value);
+      return Number.isInteger(value) && value >= 0;
+    }
+
+    function verifVal() {
+      if (mbrGaucheIsValid() && mbrDroitIsValid()) { return true; }
+      else { return false; } 
+    }
+
+    function main() {
+      if (!verifVal()) {
+        console.log(verifVal());
+        alert("Error :(");
+        return;
+      }
+     
+      else {
+
+        let res = -99;
+        
+        let op = operations.value;  
+        let n1 = Number(document.getElementById("mbrgauche").value);
+        let n2 = Number(document.getElementById("mbrdroit").value);
+                
+        if (op === "+") {
+          res = n1 + n2;
+        } else if (op === "-") {
+          res = n1 - n2;
+        } else if (op === "*") {
+          res = n1 * n2;
+        } else if (op === "/") {
+          if (n2 === 0) {
+            alert("It's over 9000!"); return;
+          } else {     
+            res = n1 / n2;
+          }
+        } else if (op === "%") {
+          if (n2 === 0) {
+            alert("It's over 9000!"); return;
+          } else {
+            res = n1 % n2;
+          }
+        }
+
+        console.log(res);
+        alert(res);
+      }
+    }
+    setInterval(alert30, 30000);
+  </script>
+
+</head>
+<body>
+  <div id="maindiv">
+    <input type="text" id="mbrgauche" class="inputtext" min="0" \>
+    <select name="operations" id="operations">
+  	<option value="+">+</option>
+  	<option value="-">-</option>
+  	<option value="*">*</option>
+  	<option value="/">/</option>
+        <option value="%">%</option>
+    </select>
+    <input type="text" id="mbrdroit" class="inputtext" min="0" \>
+    <input type="submit" value="Try me!" onclick="main()" />
+  </div>
+</body>
+</html>

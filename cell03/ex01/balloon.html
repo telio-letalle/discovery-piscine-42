@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Titre de la page</title>
+  
+  <style>
+    #maindiv {
+      width: 200px;
+      height: 200px;
+
+      background-color: red;
+      border-radius: 50%;
+      
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+   }
+  </style>
+
+  <script>
+    const colors = ["red", "green", "blue"];
+    let maincolor = 0;
+
+    function update() {
+      var elem = document.getElementById("maindiv");
+      
+      if (elem.offsetWidth+10 >= 420) {
+        elem.style.width = "200px";
+        elem.style.height = "200px";
+      } else {
+        elem.style.width = (elem.offsetWidth+10) + "px";
+        elem.style.height = (elem.offsetHeight+10) + "px";      
+      }
+      
+      maincolor+=1;
+      if (maincolor > 2) {
+        maincolor = 0;
+      }
+      elem.style.backgroundColor = colors[maincolor];   
+    }
+
+    function shrink() {
+      var elem = document.getElementById("maindiv");
+
+      if (elem.offsetWidth-5 >= 200) {
+        elem.style.width = (elem.offsetWidth-5) + "px";
+        elem.style.height = (elem.offsetHeight-5) + "px";
+      }
+
+      maincolor-=1;
+      if (maincolor < 0) {
+        maincolor = 2;
+      }
+      elem.style.backgroundColor = colors[maincolor];
+
+    }
+  </script>
+</head>
+<body>
+  <div id="maindiv" onclick="update()" onmouseleave="shrink()">  	
+  </div>
+</body>
+</html>

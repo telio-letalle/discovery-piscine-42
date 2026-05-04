@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Titre de la page</title>
+  <script src="todo.js" defer></script>
+  <style>    
+    #ft_list {
+      background-color: white;
+      width: 800px;
+      height: 60px;    
+    }
+ 
+    #container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;      
+    }  
+
+    div.child {
+      border: 1px solid black;
+      width: 801px;
+      height: 61px;
+      box-sizing: border-box;
+      background-color: red;
+      z-index: 99;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="ft_list"></div>
+    <button type="button" id="add-child">New</button>
+  </div>
+</body>
+</html>
